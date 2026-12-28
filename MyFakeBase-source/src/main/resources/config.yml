@@ -1,0 +1,6 @@
+# Khoảng cách từ người chơi tới base (1-50)
+distance: 10
+# obsidian, mining hoặc farm
+default-template: obsidian
+# true = chọn mẫu ngẫu nhiên
+random-template: true

@@ -1,0 +1,11 @@
+name: MyFakeBase
+version: '1.0'
+main: me.myfakebase.MyFakeBase
+api-version: '1.21'
+commands:
+  fakebase:
+    usage: /fakebase <place [obsidian|mining|farm]|undo|reload>
+    permission: myfakebase.use
+permissions:
+  myfakebase.use:
+    default: op
